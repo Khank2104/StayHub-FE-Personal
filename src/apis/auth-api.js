@@ -13,6 +13,12 @@ const authApi = {
   activateUser: (id) => {
     return axiosClient.put(`/users/activate/${id}`);
   },
+  updateUser: (id, data) => {
+    return axiosClient.put(`/users/update/${id}`, data);
+  },
+  deleteUser: (id) => {
+    return axiosClient.delete(`/users/delete/${id}`);
+  },
 };
 
 export default authApi;
